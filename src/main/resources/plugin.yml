@@ -1,0 +1,16 @@
+name: StrongerDragon
+version: 1.5.0
+main: de.example.strongerdragon.StrongerDragonPlugin
+api-version: '26.3'
+author: StrongerDragon
+description: Configurable Ender Dragon stats, protected transferable dragon egg, carrier glow and holder announcements.
+commands:
+  strongerdragon:
+    description: Manage StrongerDragon settings.
+    usage: /strongerdragon <reload|health <multiplikator>|damage <multiplikator>|egg>
+    aliases: [sd]
+    permission: strongerdragon.admin
+permissions:
+  strongerdragon.admin:
+    description: Allows changing StrongerDragon settings.
+    default: op

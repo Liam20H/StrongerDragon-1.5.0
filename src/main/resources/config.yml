@@ -1,0 +1,25 @@
+# Multiplikator für die maximale Gesundheit des Enderdrachen.
+# 2.0 bedeutet doppelte maximale Gesundheit.
+health-multiplier: 2.0
+
+# Multiplikator für den Angriffsschaden des Enderdrachen.
+# 1.5 bedeutet 150 Prozent des normalen Schadens.
+damage-multiplier: 1.5
+
+# Drachenei-Schutz: Nur aufhebbar, wenn kein anderer Spieler im 10-Block-Radius ist.
+# Dracheneier können nicht in Container gelegt werden.
+
+# Drachenei-Träger erhalten automatisch den Leuchteffekt (Glowing).
+# Von Spielern fallengelassene Dracheneier können von anderen Spielern aufgenommen werden.
+
+# Alle wie viele Minuten im Chat gemeldet wird, wer das Drachenei trägt.
+egg-announcement-interval-minutes: 10
+
+# Prefix der Chatmeldung (&-Farbcodes sind erlaubt).
+egg-announcement-prefix: "&6[StrongerDragon] "
+
+# Beim Ausloggen werden Dracheneier aus Inventar und Nebenhand an der Spielerposition gedroppt.
+
+# Neue Zusatzfunktion: Besitzerwechsel werden zeitnah im Chat gemeldet.
+# Die Meldungen enthalten absichtlich KEINE Koordinaten oder Weltangaben.
+# /sd egg zeigt den aktuellen Träger nur dem ausführenden Spieler.
