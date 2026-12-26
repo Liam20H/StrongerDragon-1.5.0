@@ -31,6 +31,7 @@ import org.bukkit.plugin.java.JavaPlugin;
 import java.util.List;
 import java.util.Set;
 import java.util.HashSet;
+import java.util.ArrayList;
 import java.util.UUID;
 import java.util.Locale;
 
@@ -205,9 +206,13 @@ public final class StrongerDragonPlugin extends JavaPlugin implements Listener, 
     }
 
     private List<Player> getDragonEggHolders() {
-        return getServer().getOnlinePlayers().stream()
-                .filter(this::carriesDragonEgg)
-                .toList();
+        List<Player> holders = new ArrayList<>();
+        for (Player player : getServer().getOnlinePlayers()) {
+            if (carriesDragonEgg(player)) {
+                holders.add(player);
+            }
+        }
+        return holders;
     }
 
     private String getAnnouncementPrefix() {
